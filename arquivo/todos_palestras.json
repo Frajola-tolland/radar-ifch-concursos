@@ -1,20 +1,11 @@
 [
   {
-    "titulo": "FAFIL -  VIII Jornada de Ensino de Filosofia - De 1 a 4 de dezembro",
-    "link": "https://www.ifch.ufpa.br/index.php/ultimas-noticias/832-fafil-viii-jornada-de-ensino-de-filosofia-de-1-a-4-de-dezembro",
-    "fonte": "IFCH",
-    "tipo": "presencial_rmb",
-    "inicio": "2026-12-01",
-    "fim": "2026-12-31",
-    "expira": "2027-01-01"
-  },
-  {
     "titulo": "PPGEO/FGC - Projeto Roteiros Geoturístico pelos Caminhos da COP 30",
     "link": "https://www.ifch.ufpa.br/index.php/ultimas-noticias/838-ppgeo-fgc-projeto-roteiros-geoturistico-pelos-caminhos-da-cop-30",
     "fonte": "IFCH",
     "tipo": "presencial_rmb",
-    "inicio": "2027-01-01",
-    "fim": "2027-01-31",
-    "expira": "2027-02-01"
+    "inicio": "2027-01-02",
+    "fim": "2027-02-01",
+    "expira": "2027-02-02"
   }
 ]
